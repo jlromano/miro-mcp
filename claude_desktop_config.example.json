@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "miro": {
+      "command": "node",
+      "args": ["/path/to/miro-mcp/dist/index.js"],
+      "env": {
+        "MIRO_ACCESS_TOKEN": "your_miro_access_token_here"
+      }
+    }
+  }
+}
